@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|c:\\users\\dell\\source\\repos\\adavanced 3\\adavanced 3\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|solutionrelative:adavanced 3\\history.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|c:\\users\\dell\\source\\repos\\adavanced 3\\adavanced 3\\simulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|solutionrelative:adavanced 3\\simulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|c:\\users\\dell\\source\\repos\\adavanced 3\\adavanced 3\\emailadresses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|solutionrelative:adavanced 3\\emailadresses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|c:\\users\\dell\\source\\repos\\adavanced 3\\adavanced 3\\phonenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|solutionrelative:adavanced 3\\phonenumber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|c:\\users\\dell\\source\\repos\\adavanced 3\\adavanced 3\\leaderboared.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|solutionrelative:adavanced 3\\leaderboared.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|c:\\users\\dell\\source\\repos\\adavanced 3\\adavanced 3\\studentsgrades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|solutionrelative:adavanced 3\\studentsgrades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|c:\\users\\dell\\source\\repos\\adavanced 3\\adavanced 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0734A1DA-1B69-4A99-87ED-5FE4C13BB416}|Adavanced 3\\Adavanced 3.csproj|solutionrelative:adavanced 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "History.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\History.cs",
+              "RelativeDocumentMoniker": "Adavanced 3\\History.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\History.cs",
+              "RelativeToolTip": "Adavanced 3\\History.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACsAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T12:12:54.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Simulator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\Simulator.cs",
+              "RelativeDocumentMoniker": "Adavanced 3\\Simulator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\Simulator.cs",
+              "RelativeToolTip": "Adavanced 3\\Simulator.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAC8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T12:05:46.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmailAdresses.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\EmailAdresses.cs",
+              "RelativeDocumentMoniker": "Adavanced 3\\EmailAdresses.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\EmailAdresses.cs",
+              "RelativeToolTip": "Adavanced 3\\EmailAdresses.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T11:52:18.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PhoneNumber.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\PhoneNumber.cs",
+              "RelativeDocumentMoniker": "Adavanced 3\\PhoneNumber.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\PhoneNumber.cs",
+              "RelativeToolTip": "Adavanced 3\\PhoneNumber.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAQwCkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T11:41:35.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LeaderBoared.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\LeaderBoared.cs",
+              "RelativeDocumentMoniker": "Adavanced 3\\LeaderBoared.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\LeaderBoared.cs",
+              "RelativeToolTip": "Adavanced 3\\LeaderBoared.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAD0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T11:28:07.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentsGrades.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\StudentsGrades.cs",
+              "RelativeDocumentMoniker": "Adavanced 3\\StudentsGrades.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\StudentsGrades.cs",
+              "RelativeToolTip": "Adavanced 3\\StudentsGrades.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAEYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T11:08:27.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\Program.cs",
+              "RelativeDocumentMoniker": "Adavanced 3\\Program.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\Adavanced 3\\Adavanced 3\\Program.cs",
+              "RelativeToolTip": "Adavanced 3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T11:07:52.008Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

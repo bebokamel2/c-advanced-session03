@@ -1,0 +1,15 @@
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\bin\Debug\net10.0\Adavanced 3.exe
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\bin\Debug\net10.0\Adavanced 3.deps.json
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\bin\Debug\net10.0\Adavanced 3.runtimeconfig.json
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\bin\Debug\net10.0\Adavanced 3.dll
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\bin\Debug\net10.0\Adavanced 3.pdb
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\obj\Debug\net10.0\Adavanced 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\obj\Debug\net10.0\Adavanced 3.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\obj\Debug\net10.0\Adavanced 3.AssemblyInfo.cs
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\obj\Debug\net10.0\Adavanced 3.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\obj\Debug\net10.0\Adavanced 3.dll
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\obj\Debug\net10.0\refint\Adavanced 3.dll
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\obj\Debug\net10.0\Adavanced 3.pdb
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\obj\Debug\net10.0\Adavanced 3.genruntimeconfig.cache
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\obj\Debug\net10.0\ref\Adavanced 3.dll
+C:\Users\dell\source\repos\Adavanced 3\Adavanced 3\obj\Debug\net10.0\Adavance.1FB0FE00.Up2Date
